@@ -8,29 +8,37 @@
 </head>
 <body>
 <h1>clip-stats: privacy policy</h1>
-<p><i>Last updated: 7 December 2026</i></p>
+<p><i>Last updated: 8 December 2026</i></p>
 
 <h2>What the app is</h2>
-<p>clip-stats is a private tool used only by its two developers to read the analytics of their own YouTube channel.
-It is not offered to anyone else.</p>
+<p>clip-stats is a private tool used only by its two developers to read the statistics of their own videos on
+YouTube, Facebook, Instagram and TikTok. It is not offered to anyone else.</p>
 
 <h2>What data it accesses</h2>
-<p>When the channel owner signs in with Google, the app asks for read-only access
-(<code>youtube.readonly</code> and <code>yt-analytics.readonly</code>) and reads:</p>
+<p>Only for the accounts the developers own or manage, and only with read access:</p>
 <ul>
-  <li>the channel's list of uploaded videos (title, publish date, length),</li>
-  <li>each video's analytics: views, engaged views, likes, comments, shares, watch time, average view duration,
-      traffic sources and the audience retention curve.</li>
+  <li><b>YouTube</b> (Google sign-in, <code>youtube.readonly</code> and <code>yt-analytics.readonly</code>): the
+      channel's uploaded videos (title, publish date, length) and each video's views, engaged views, likes, comments,
+      shares, watch time, average view duration, traffic sources and audience retention curve.</li>
+  <li><b>Facebook</b> (Meta, <code>pages_show_list</code>, <code>pages_read_engagement</code>,
+      <code>read_insights</code>): the Page's reels (text, date, length) and each reel's plays, reactions, comment
+      count, shares, watch time and retention curve.</li>
+  <li><b>Instagram</b> (Meta, <code>instagram_basic</code>, <code>instagram_manage_insights</code>): the professional
+      account's reels (caption, date, link) and each reel's views, reach, likes, comment count, shares, saves, watch
+      time and skip rate.</li>
+  <li><b>TikTok</b> (Login Kit, <code>user.info.basic</code>, <code>video.list</code>): the account's display name and
+      its videos (description, date, length, link) with their view, like, comment and share counts.</li>
 </ul>
-<p>It does not read comments' contents, viewers' personal information, emails, or anything outside YouTube.</p>
+<p>It does not read the text of comments, messages, viewers' personal information, emails, followers' identities,
+or anything about other people's accounts.</p>
 
 <h2>How the data is used and stored</h2>
 <ul>
   <li>The numbers are saved in a small database file on the developers' own computers, only to see how their own
       videos perform.</li>
-  <li>The Google sign-in token is stored only on the computer where the sign-in was made.</li>
+  <li>Sign-in tokens are stored only on the computer where the sign-in was made, never shared or uploaded.</li>
   <li>No data is sent to any server of ours, sold, shared with third parties, or used for advertising.</li>
-  <li>The app never uploads, edits or deletes anything on YouTube.</li>
+  <li>The app never uploads, edits or deletes anything, and never sends messages, on any platform.</li>
 </ul>
 
 <h2>Google API Services</h2>
@@ -41,9 +49,14 @@ including the Limited Use requirements. The app uses YouTube API Services; see t
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>Removing access and data</h2>
-<p>Access can be removed at any time at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Deleting the app's
-database and token files on the computer removes all data it saved.</p>
+<p>Access can be removed at any time:</p>
+<ul>
+  <li>YouTube: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a></li>
+  <li>Facebook: Facebook Settings &rarr; Business integrations (or Apps and websites)</li>
+  <li>Instagram: Instagram Settings &rarr; Apps and websites</li>
+  <li>TikTok: TikTok Settings and privacy &rarr; Security and permissions &rarr; Apps and services permissions</li>
+</ul>
+<p>Deleting the app's database and token files on the computer removes all data it saved.</p>
 
 <h2>Contact</h2>
 <p>Questions: open an issue in this site's GitHub repository.</p>
